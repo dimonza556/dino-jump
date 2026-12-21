@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#2a2358" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Hoppix - Sky Climb</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <style>html,body{background:#2a2358;height:100%;margin:0;overflow:hidden}#boot{z-index:100;color:#fff;background:linear-gradient(#5b7cff,#a6d8ff);flex-direction:column;justify-content:center;align-items:center;gap:18px;font-family:Chalkboard SE,Marker Felt,Comic Sans MS,Segoe Print,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif;transition:opacity .25s;display:flex;position:fixed;top:0;bottom:0;left:0;right:0}#boot .logo{letter-spacing:2px;color:#fff;text-shadow:0 4px #2b2140,0 0 #2b2140,-2px -2px #2b2140,2px -2px #2b2140,-2px 2px #2b2140,2px 2px #2b2140;font-size:clamp(40px,12vmin,84px);font-weight:900;transform:rotate(-3deg)}#boot .blob{background:#ff7a59;border:4px solid #2b2140;border-radius:46% 54% 50% 50%;width:56px;height:56px;animation:.7s cubic-bezier(.3,.7,.4,1) infinite bootHop;position:relative}#boot .blob:before,#boot .blob:after{content:"";background:#fff;border:3px solid #2b2140;border-radius:50%;width:12px;height:14px;position:absolute;top:16px}#boot .blob:before{left:8px}#boot .blob:after{right:8px}#boot .bar{background:#ffffff59;border:3px solid #2b2140;border-radius:10px;width:min(60vw,320px);height:14px;overflow:hidden}#boot .bar i{background:#ffd23f;width:0%;height:100%;transition:width .15s;display:block}@keyframes bootHop{0%,to{transform:translateY(0)scale(1.1,.9)}50%{transform:translateY(-26px)scale(.92,1.08)}}</style>
+  <script src="./sprites-data.js"></script>
+  <script defer src="./assets/index-BdRgUlDN.js"></script>
+</head>
+<body>
+  <div id="app">
+    <div id="stage">
+      <div id="game"></div>
+      <div id="ui"></div>
+    </div>
+  </div>
+  <div id="boot" role="status" aria-live="polite">
+    <div class="blob"></div>
+    <div class="logo">HOPPIX</div>
+    <div class="bar"><i id="boot-bar"></i></div>
+  </div>
+  <noscript>Hoppix needs JavaScript enabled.</noscript>
+</body>
+</html>
